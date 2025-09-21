@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Мерзкие болезни — энциклопедия ужаса</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Мерзкие болезни</h1>
+    <p class="tagline">Самые отвратительные, пугающие и смешные недуги человечества</p>
+
+    <div class="controls">
+      <input id="search" type="search" placeholder="Поиск по кошмарам…" />
+      <select id="filter">
+        <option value="all">Все категории</option>
+        <option value="bacterial">Бактериальные</option>
+        <option value="viral">Вирусные</option>
+        <option value="parasitic">Паразитарные</option>
+      </select>
+      <select id="sort">
+        <option value="name">Сортировка: название</option>
+        <option value="severity">Сортировка: тяжесть</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <section id="cards" class="cards" aria-live="polite"></section>
+  </main>
+
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-content">
+      <button id="modalClose" class="modal-close" aria-label="Закрыть">✕</button>
+      <img id="modalImg" alt="" class="modal-img"/>
+      <h2 id="modalTitle"></h2>
+      <p id="modalCategory" class="muted"></p>
+      <p id="modalDesc"></p>
+      <h3>Симптомы</h3>
+      <ul id="modalSymptoms"></ul>
+      <h3>Профилактика</h3>
+      <ul id="modalPrevention"></ul>
+      <p class="disclaimer">Эта информация отвратительна и может вызывать смех. Не для слабонервных.</p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <small>Энциклопедия смешного ужаса :D</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
